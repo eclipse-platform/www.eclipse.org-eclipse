@@ -277,3 +277,26 @@ Before:
 After:
 
 ![Selected Toggle Mark Occurrences button in a subtle gray on a dark toolbar](images/toolitem-selected-dark-theme-after.png)
+
+---
+## Equinox Changes
+
+### Equinox Service Loader Mediator
+<!-- https://github.com/eclipse-equinox/equinox/pull/295 -->
+<details>
+<summary>Contributors</summary>
+
+- [Hannes Wellmann](https://github.com/HannesWell)
+- [Christoph Läubrich](https://github.com/laeubi)
+</details>
+
+To enable the use of the standard Java `ServiceLoader` facility across bundle boundaries in an OSGi runtime,
+the Equinox OSGi framework now has its own [_Service Loader Mediator_](https://docs.osgi.org/specification/osgi.cmpn/8.1.0/service.loader.html) implemented in the `org.eclipse.equinox.spi` framework extension.
+
+Previously `org.apache.aries.spifly.dynamic.bundle` from the _Apache Aries_ project was used for that purpose in most Eclipse applications.
+The new `org.eclipse.equinox.spi` framework extension has the advantage that it has zero dependencies and is more convenient to use:
+- `org.eclipse.equinox.spi` itself does not need to be started; it works automatically when included in a runtime.
+- Service provider bundles do not need to be started to be visible.
+
+By default, `org.eclipse.equinox.spi` does not print any output to the console.
+But if debug information is required, it can be enabled via the `org.eclipse.equinox.spi/debug/registrations` tracing option.
