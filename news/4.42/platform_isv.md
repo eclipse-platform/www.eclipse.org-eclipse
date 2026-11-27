@@ -300,3 +300,19 @@ The new `org.eclipse.equinox.spi` framework extension has the advantage that it 
 
 By default, `org.eclipse.equinox.spi` does not print any output to the console.
 But if debug information is required, it can be enabled via the `org.eclipse.equinox.spi/debug/registrations` tracing option.
+
+### Log level threshold for equinox.slf4j
+<!-- https://github.com/eclipse-equinox/equinox/pull/1377 -->
+<details>
+<summary>Contributors</summary>
+
+- [Hannes Wellmann](https://github.com/HannesWell)
+</details>
+
+The `org.eclipse.equinox.slf4j` SLF4J provider now has a log-level threshold, which acts as filter and only forwards SLF4J log messages to the Equinox logging backend whose level is above or equal to the threshold.
+The default value is `INFO` and it can be configured through the system-property `equinox.slf4j.logThreshold`.
+To restore the previous behavior, add the following VM argument:
+```
+-Dequinox.slf4j.logThreshold=TRACE
+```
+Due to the default configuration of the Equinox log facility, previously messages of all levels where logged and frequently overwhelmed the logging target.
