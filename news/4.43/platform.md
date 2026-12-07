@@ -7,10 +7,37 @@ A special thanks to everyone who [contributed to Eclipse-Platform](acknowledgeme
 ## Views, Dialogs and Toolbar
 -->
 
-<!--
 ---
 ## Text Editors
--->
+
+### Block End Code Minings
+<!-- https://github.com/eclipse-platform/eclipse.platform.ui/pull/4226 -->
+<details>
+<summary>Contributors</summary>
+
+- [Lars Vogel](https://github.com/vogella)
+</details>
+
+Text editors can now show which block a closing brace belongs to.
+At the closing `}` of a long block, a code mining repeats the opening line of that block, prefixed with `//`,
+so it reads like the closing brace comment people write by hand.
+
+![Block end code minings in a Java editor](images/block-end-code-mining-java.png)
+
+Braces are matched structurally, independent of the language,
+so this also works in generic editors, for example for JavaScript.
+
+![Block end code minings in a JavaScript file](images/block-end-code-mining-javascript.png)
+
+Braces in comments and string literals are skipped when the editor marks them with its document partitioning.
+Editors without such partitioning, for example those based on TextMate, may show a wrong label for braces inside comments or strings.
+
+The feature is off by default.
+Enable it with `Show block end code minings` in `Preferences > General > Editors > Text Editors`.
+With `Minimum block size (lines)` you set how many lines a block must span before it is annotated, 20 by default.
+These settings and the existing settings for problem annotation code minings are now grouped in a new `Code Minings` section.
+
+![Code Minings settings on the Text Editors preference page](images/block-end-code-mining-preferences.png)
 
 <!--
 ---
