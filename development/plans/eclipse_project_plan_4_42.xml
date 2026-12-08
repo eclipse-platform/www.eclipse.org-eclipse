@@ -62,7 +62,7 @@ Last revised September 03, 2026.
   <li>Eclipse Equinox (runtime and source repositories) (downloadable).</li>
   <li>Eclipse Platform (runtime and source repositories) (downloadable).</li>
   <li>Eclipse ECJ (runtime and source for the Eclipse Compiler for Java) (downloadable).</li>
-  <li>Eclipse PDE (Installable from repository for the Plug-in Development Environment).</li>
+  <li>Eclipse PDE (Installable from repository).</li>
   <li>Eclipse SDK Examples (Installable from repository).</li>
   <li>SWT distribution (downloadable).</li>
 </ul>
@@ -119,10 +119,10 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
   environments, requiring their source code to only reference facilities available
   in particular class libraries (e.g. Java 22, Java 23, etc).</p>
 <p>
-  In general, the 4.42 release of the Eclipse Project is developed on Java SE 25 VMs.
+  In general, the 4.42 release of the Eclipse Project is developed on Java-SE 25 VMs.
   As such, the Eclipse SDK as a whole
   is targeted at all modern, desktop Java VMs. Most functionality is available for
-  Java SE 25 level development everywhere, and extended development capabilities are made
+  Java-SE 25 level development everywhere, and extended development capabilities are made
   available on the VMs that support them.</p>
 <p>There are many different implementations of the Java Platform running atop
   a variety of operating systems. We focus our testing on a handful of
@@ -178,8 +178,7 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
 			</td>
 			<td rowspan="1">x86 64-bit</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
 			</td>
 			<td rowspan="1">Win32</td>
 		</tr>
@@ -194,16 +193,16 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
 				aarch64<br/>
 			</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
+				OpenJDK 27.0.1.1 (non-LTS)<br/>
 			</td>
 			<td rowspan="2">GTK 3</td>
 		</tr>
 		<tr class="c1">
 			<td rowspan="1">Power 64-bit LE</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
+				OpenJDK 27.0.1.1 (non-LTS)<br/>
 			</td>
 		</tr>
 		<!-- ************ SLES ************** -->
@@ -214,16 +213,16 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
 			</td>
 			<td rowspan="1">x86 64-bit</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
+				OpenJDK 27.0.1.1 (non-LTS)<br/>
 			</td>
 			<td rowspan="2">GTK 3</td>
 		</tr>
 		<tr class="c0">
 			<td rowspan="1">Power 64-bit LE</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
+				OpenJDK 27.0.1.1 (non-LTS)<br/>
 			</td>
 		</tr>
 
@@ -236,8 +235,8 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
 				aarch64<br/>
 			</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
+				OpenJDK 27.0.1.1 (non-LTS)<br/>
 			</td>
 			<td rowspan="1">GTK 3</td>
 		</tr>
@@ -254,8 +253,7 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
 			<td rowspan="1">x86 64-bit</td>
 			
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 25.0.5.1 (LTS)<br/>
 			</td>
 			
 			<td rowspan="2">Cocoa</td>
@@ -270,8 +268,7 @@ NOTE: This is only necessary once per year. For us with the 202x-03 release.
 				M1 (arm64)
 			</td>
 			<td rowspan="1">
-				OpenJDK 25.0.4 (LTS)<br/>
-				OpenJDK 26.0.2 (non-LTS)<br/>
+				OpenJDK 27.0.1.1 (non-LTS)<br/>
 			</td>
 		</tr>
 	</table>
