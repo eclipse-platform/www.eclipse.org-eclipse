@@ -86,6 +86,21 @@ On macOS, selected text already kept its colors, so nothing changes there.
 
 ![Selected Java code keeping its syntax colors in the dark theme](images/styledtext-selection-syntax-colors-dark.png)
 
+### Folding Submenu in the Ruler Context Menu
+<!-- https://github.com/eclipse-platform/eclipse.platform.ui/pull/4547 -->
+<details>
+<summary>Contributors</summary>
+
+- [Lars Vogel](https://github.com/vogella)
+</details>
+
+Text editors that support folding but have no ruler menu of their own,
+such as the Generic Editor used by Wild Web Developer,
+now offer a `Folding` submenu in the ruler context menu.
+It contains `Enable Folding`, `Expand All` and `Collapse All`.
+The `Toggle Folding` key binding now works in these editors too.
+Editors that have their own ruler context menu, such as the Java editor, are not affected.
+
 <!--
 ---
 ## Preferences
