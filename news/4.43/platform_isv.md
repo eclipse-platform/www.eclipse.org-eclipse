@@ -2,10 +2,26 @@
 
 A special thanks to everyone who [contributed to Eclipse-Platform](acknowledgements.md#eclipse-platform) or [contributed to Equinox](acknowledgements.md#equinox) in this release!
 
-<!--
 ---
 ## Platform Changes
--->
+
+### Typed Stream of Selected Elements
+<!-- https://github.com/eclipse-platform/eclipse.platform.ui/pull/4579 -->
+<details>
+<summary>Contributors</summary>
+
+- [Lars Vogel](https://github.com/vogella)
+</details>
+
+`IStructuredSelection.stream(Class)` returns the selected elements of a given type, in selection order.
+You no longer need a raw-type cast or a `filter(type::isInstance).map(type::cast)` chain:
+
+```java
+List<IResource> resources = viewer.getStructuredSelection().stream(IResource.class).toList();
+```
+
+Elements of other types and `null` elements are skipped.
+Since it is a default method, existing implementations of `IStructuredSelection` get it without changes.
 
 ---
 ## SWT Changes
