@@ -82,6 +82,33 @@ The selection is saved even if theming was disabled at startup, so a single rest
 
 ![Theme controls shown and hidden by the Enable theming checkbox](images/enable-theme.gif)
 
+### Theme Switches Apply to Open Windows (Windows)
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3931 -->
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3945 -->
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/4023 -->
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/4024 -->
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3944 -->
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3956 -->
+<!-- https://github.com/eclipse-platform/eclipse.platform.ui/pull/4662 -->
+<details>
+<summary>Contributors</summary>
+
+- [Lars Vogel](https://github.com/vogella)
+</details>
+
+On Windows, switching between the Light and Dark themes in a running Eclipse now also updates the windows that are already open.
+Before, several native parts kept the look of the theme they were created in until the next restart.
+Now the following switch in place:
+the title bar, the menu bar and its menus,
+scroll bars, text fields, table and tree headers and tooltips,
+and the borders of text fields and tables.
+In the Dark theme, tree headers now draw their column separators in the same dark color as table headers.
+
+In the Dark theme, push buttons now use the native dark Windows button,
+so they match other dark Windows applications.
+
+![Preferences dialog in the Dark theme on Windows with native dark push buttons](images/windows-dark-theme-native-buttons.png)
+
 <!--
 ---
 ## Views, Dialogs and Toolbar
