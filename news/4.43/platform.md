@@ -2,10 +2,36 @@
 
 A special thanks to everyone who [contributed to Eclipse-Platform](acknowledgements.md#eclipse-platform) or [contributed to Equinox](acknowledgements.md#equinox) in this release!
 
-<!--
+
 ---
 ## Views, Dialogs and Toolbar
--->
+
+### Image Viewer with Zoom and Pan
+<!-- https://github.com/eclipse-platform/eclipse.platform.ui/pull/4558 -->
+<details>
+<summary>Contributors</summary>
+
+- [Deepika Udayagiri](https://github.com/deepika-u)
+</details>
+
+Image files (such as **PNG, JPEG, GIF, BMP, ICO,** and **TIFF**) now open in a dedicated `Image Viewer` editor,
+which provides interactive zoom and pan directly within the workbench.
+
+![Image Viewer editor showing an opened image](images/image-viewer-editor.png)
+
+When zoomed in, you can scroll the image with the scrollbars or with the arrow, `Page Up`, `Page Down`, `Home` and `End` keys.
+
+![Image Viewer editor showing a zoomed-in image](images/image-viewer-zoomed-in.png)
+
+You can zoom in and out interactively:
+- `Left-click` zooms in, and `Ctrl+click` (`Cmd+click` on macOS) zooms out.
+- `Ctrl+mouse wheel` (`Cmd+mouse wheel` on macOS) zooms continuously, centered on the mouse pointer.
+- A trackpad pinch gesture zooms in and out.
+- The editor's context menu offers `Zoom In`, `Zoom Out`, `Fit to Window`, and `Actual Size`.
+
+![Zooming and panning an image in the Image Viewer editor](images/image-viewer-zoom-pan.gif)
+
+*Note : SVG files, and images that SWT cannot decode will be opened in embedded browser editor.*
 
 ---
 ## Text Editors
