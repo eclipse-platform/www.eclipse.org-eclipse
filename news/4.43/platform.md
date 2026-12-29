@@ -65,6 +65,19 @@ These settings and the existing settings for problem annotation code minings are
 
 ![Code Minings settings on the Text Editors preference page](images/block-end-code-mining-preferences.png)
 
+### Consistent Word Deletion in Text Fields and Editors (Windows)
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3725 -->
+<details>
+<summary>Contributors</summary>
+
+- [Lars Vogel](https://github.com/vogella)
+</details>
+
+On Windows, `Ctrl+Delete` and `Ctrl+Backspace` now use the same word boundaries in text fields, editable combo boxes and text editors.
+Previously, text fields and combo boxes followed their own rules, so the same shortcut could delete more than in an editor.
+For example, if you press `Ctrl+Delete` at the start of `foo.bar baz`, only `foo` is now deleted,
+where a text field used to delete `foo.bar` as well as the space after it.
+
 ### Syntax Colors Stay Visible in Selected Text
 <!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3938 -->
 <details>
