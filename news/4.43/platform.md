@@ -113,7 +113,23 @@ The selection is saved even if theming was disabled at startup, so a single rest
 ## Views, Dialogs and Toolbar
 -->
 
-<!--
 ---
 ## General Updates
--->
+
+### Monitor-Specific Scaling Keeps Up with Large Tables and Trees (Windows)
+<!-- https://github.com/eclipse-platform/eclipse.platform.swt/pull/3924 -->
+<details>
+<summary>Contributors</summary>
+
+- [Heiko Klare](https://github.com/HeikoKlare)
+</details>
+
+With [monitor-specific UI scaling](../4.36/platform.md#monitor-specific-ui-scaling-as-default-windows-only),
+moving a window with a large virtual `Table` or `Tree` to a monitor with a different zoom could freeze the UI for seconds.
+Such a move is now instant, as only rows that have already been shown are adapted to the new zoom.
+If this was a reason for you to disable monitor-specific scaling,
+either with the preference `Use monitor-specific UI scaling` on `Preferences > General > Appearance`
+or with the VM argument `-Dswt.autoScale.updateOnRuntime=false`,
+now is a good time to give it another try.
+
+`SWT.ZoomChanged` listeners are no longer notified for items that have not received their data yet.
