@@ -2,10 +2,28 @@
 
 A special thanks to everyone who [contributed to Eclipse-Platform](acknowledgements.md#eclipse-platform) or [contributed to Equinox](acknowledgements.md#equinox) in this release!
 
-<!--
 ---
 ## Platform Changes
--->
+
+### Skip the Restart Prompt After a Theme Switch
+<!-- https://github.com/eclipse-platform/eclipse.platform.ui/pull/4665 -->
+<details>
+<summary>Contributors</summary>
+
+- [Lars Vogel](https://github.com/vogella)
+</details>
+
+If your RCP product restyles all of its parts at runtime,
+you can now switch off the restart prompt that appears after a theme switch.
+Add this line to the `plugin_customization.ini` of your product:
+
+```ini
+org.eclipse.ui.workbench/promptRestartOnThemeChange=false
+```
+
+The preference applies to the `Appearance` preference page and to the theme menu.
+It defaults to `true`, so nothing changes unless you opt out.
+Enabling or disabling theming, changing the icon pack and changing the rescale setting still prompt for a restart.
 
 ---
 ## SWT Changes
